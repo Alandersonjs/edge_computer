@@ -1,0 +1,1 @@
+{"time": "2026-02-27 18:43:59.835664", "metrics": {"cpu": 16.1, "ram": 53.1, "latency": null, "network": {"sent": 245858137, "recv": 593394344}}, "alerts": [], "decision": "LOCAL_ONLY"}
